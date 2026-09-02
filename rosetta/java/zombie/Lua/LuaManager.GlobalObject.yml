@@ -8082,47 +8082,49 @@ languages:
                 basic: void
                 full: void
           - name: renderLine
+            note: |-
+              Renders a line in the game world from one set of world coordinates to another following a specific RGBA color. 
             modifiers:
             - public
             - static
             parameters:
-            - name: arg0
+            - name: x
               type:
                 basic: float
                 full: float
-            - name: arg1
+            - name: y
               type:
                 basic: float
                 full: float
-            - name: arg2
+            - name: z
               type:
                 basic: float
                 full: float
-            - name: arg3
+            - name: tx
               type:
                 basic: float
                 full: float
-            - name: arg4
+            - name: ty
               type:
                 basic: float
                 full: float
-            - name: arg5
+            - name: tz
               type:
                 basic: float
                 full: float
-            - name: arg6
+            - name: r
               type:
                 basic: float
                 full: float
-            - name: arg7
+            - name: g
               type:
                 basic: float
                 full: float
-            - name: arg8
+            - name: b
               type:
                 basic: float
                 full: float
-            - name: arg9
+            - name: a
               type:
                 basic: float
                 full: float
